@@ -1,11 +1,16 @@
 {
-  "version": "0.2.0",
+  "version": "0.1.0",
   "fecha": "29/11/2026",
   "minima": "0.1.0",
   "aviso": "",
-  "novedades": [
-    "Primera versión pública del port."
-  ],
+  "novedades": {
+    "es": [
+      "Primera versión pública del port."
+    ],
+    "ja": [
+      "移植版の最初の公開バージョン。"
+    ]
+  },
   "enlaces": {
     "pc": "https://oueuok.short.gy/sKcFuD",
     "android": "https://oueuok.short.gy/sKcFuD"
