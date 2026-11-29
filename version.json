@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "fecha": "29/11/2026",
-  "minima": "0.2.0",
+  "minima": "0.1.0",
   "aviso": "",
   "novedades": [
     "Primera versión pública del port."
