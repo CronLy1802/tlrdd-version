@@ -1,42 +1,18 @@
 {
-  // Versión disponible. Si supera la instalada, el juego detecta una actualización.
   "version": "0.2.0",
-
-  // Fecha informativa que aparece junto a la nueva versión.
-  "fecha": "29/11/2026",
-
-  // Si la versión instalada es menor que esta, muestra el aviso
-  // de incompatibilidad de partidas. No borra las partidas.
-  // ELIMINA ESTA LÍNEA si no has confirmado esa incompatibilidad.
+  "fecha": "3/12/2026",
   "minima": "0.1.0",
-
-  // Mensaje adicional en Actualizar, incluso sin una versión nueva.
-  // Déjalo vacío ("") para no mostrarlo.
   "aviso": "",
-
-  // Cambios de la actualización, separados por idioma.
   "novedades": {
-
-    // Español. También se usa si falta el idioma del jugador.
     "es": [
-      // Cada texto entre comillas es una novedad. Se muestran hasta seis.
       "Primera versión pública del port."
     ],
-
-    // Japonés. Puedes añadir también "en", "ru" y "pt".
     "ja": [
-      // Traducción al japonés de la novedad.
       "移植版の最初の公開バージョン。"
     ]
   },
-
-  // Direcciones que abre el botón Descargar.
   "enlaces": {
-
-    // Enlace de descarga para PC.
     "pc": "https://oueuok.short.gy/sKcFuD",
-
-    // Enlace de descarga para Android.
     "android": "https://oueuok.short.gy/sKcFuD"
   }
 }
